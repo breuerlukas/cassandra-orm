@@ -51,7 +51,7 @@ dependencies {
 
   implementation("com.datastax.oss:java-driver-core:4.17.0")
 
-  implementation("org.json:json:20260814")
+  implementation("org.json:json:20261213")
   implementation("commons-io:commons-io:2.22.0")
 
   implementation("de.lukasbreuer:iteron:1.0.0")
